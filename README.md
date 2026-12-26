@@ -50,7 +50,7 @@ Every model is modelled by code in Blender, with Python scripts I wrote for thes
 
 ## Want the rest?
 
-The full **[Modular Apartment Interior Kit on itch.io](https://vuena.itch.io/modular-apartment-interior-kit)** has 153 models: modular walls on a 2 m grid, seven floors, doors, windows and stairs, plus a furnished living room, kitchen, bedroom, bathroom, kids room, home office and laundry, with doors and drawers that open. It comes with a two-storey demo apartment and a Godot 4 project. Buying it is what keeps me making these, and this free sample stays free either way.
+The full **[Modular Apartment Interior Kit on itch.io](https://vuena.itch.io/modular-apartment-interior-kit)** includes modular walls on a 2 m grid, floors, doors, windows and stairs, plus furniture and clutter for living rooms, kitchens, bedrooms, bathrooms, kids rooms, home offices and laundry rooms. It includes separate door and drawer parts and furnished demo scenes. Check the paid listing for the current model count, engine-specific downloads and version coverage. Buying it is what keeps me making these, and this free sample stays free either way.
 
 - Free sample on itch: https://vuena.itch.io/modular-apartment-interior-kit-free
 - Browse every model: https://models.popyca.com
